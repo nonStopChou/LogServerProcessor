@@ -1,0 +1,29 @@
+ListLogAnalyzer
+--- JVM Memory Usage (MB) ---
+Total Heap Allocated: 258.00 MB
+Used Heap Memory:     9.45 MB
+Free Heap Memory:     248.55 MB
+Maximum Heap Limit:   4096.00 MB
+-----------------------------
+--- JVM Memory Usage (MB) ---
+Total Heap Allocated: 1430.00 MB
+Used Heap Memory:     502.01 MB
+Free Heap Memory:     927.99 MB
+Maximum Heap Limit:   4096.00 MB
+-----------------------------
+20:18:55.195 [main] INFO com.logprocessor.usecase.log.AnalyzeLogAndPushUsecaseImpl -- Total processing time for 6 files: 1879 ms
+
+StreamLogAnalyzer
+--- JVM Memory Usage (MB) ---
+Total Heap Allocated: 258.00 MB
+Used Heap Memory:     9.46 MB
+Free Heap Memory:     248.54 MB
+Maximum Heap Limit:   4096.00 MB
+-----------------------------
+--- JVM Memory Usage (MB) ---
+Total Heap Allocated: 372.00 MB
+Used Heap Memory:     82.45 MB
+Free Heap Memory:     289.55 MB
+Maximum Heap Limit:   4096.00 MB
+-----------------------------
+20:20:33.949 [main] INFO com.logprocessor.usecase.log.AnalyzeLogAndPushUsecaseImpl -- Total processing time for 6 files: 1717 ms
